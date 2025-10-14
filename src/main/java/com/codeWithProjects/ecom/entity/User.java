@@ -3,7 +3,7 @@ import com.codeWithProjects.ecom.enums.CompteStatus;
 import com.codeWithProjects.ecom.enums.UserRole;
 
 import jakarta.persistence.*;
-import lombok.Data;;import java.util.List;
+import lombok.Data;import java.util.List;
 
 @Entity
 @Data
